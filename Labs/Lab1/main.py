@@ -1,1 +1,1 @@
-Cloud Computing Lab 1
+print("Cloud Computing Lab 1")
